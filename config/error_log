@@ -1,0 +1,50 @@
+[16-Nov-2025 17:21:49 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'USUARIO'@'localhost' (using password: YES) in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php:3
+Stack trace:
+#0 /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php(3): PDO->__construct('mysql:host=loca...', 'USUARIO', Object(SensitiveParameterValue), Array)
+#1 {main}
+  thrown in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php on line 3
+[16-Nov-2025 17:21:49 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'USUARIO'@'localhost' (using password: YES) in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php:3
+Stack trace:
+#0 /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php(3): PDO->__construct('mysql:host=loca...', 'USUARIO', Object(SensitiveParameterValue), Array)
+#1 {main}
+  thrown in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php on line 3
+[16-Nov-2025 17:21:50 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'USUARIO'@'localhost' (using password: YES) in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php:3
+Stack trace:
+#0 /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php(3): PDO->__construct('mysql:host=loca...', 'USUARIO', Object(SensitiveParameterValue), Array)
+#1 {main}
+  thrown in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php on line 3
+[16-Nov-2025 17:21:50 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'USUARIO'@'localhost' (using password: YES) in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php:3
+Stack trace:
+#0 /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php(3): PDO->__construct('mysql:host=loca...', 'USUARIO', Object(SensitiveParameterValue), Array)
+#1 {main}
+  thrown in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php on line 3
+[16-Nov-2025 17:21:50 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'USUARIO'@'localhost' (using password: YES) in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php:3
+Stack trace:
+#0 /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php(3): PDO->__construct('mysql:host=loca...', 'USUARIO', Object(SensitiveParameterValue), Array)
+#1 {main}
+  thrown in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php on line 3
+[16-Nov-2025 17:21:50 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'USUARIO'@'localhost' (using password: YES) in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php:3
+Stack trace:
+#0 /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php(3): PDO->__construct('mysql:host=loca...', 'USUARIO', Object(SensitiveParameterValue), Array)
+#1 {main}
+  thrown in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php on line 3
+[16-Nov-2025 17:21:51 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'USUARIO'@'localhost' (using password: YES) in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php:3
+Stack trace:
+#0 /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php(3): PDO->__construct('mysql:host=loca...', 'USUARIO', Object(SensitiveParameterValue), Array)
+#1 {main}
+  thrown in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php on line 3
+[16-Nov-2025 17:21:51 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'USUARIO'@'localhost' (using password: YES) in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php:3
+Stack trace:
+#0 /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php(3): PDO->__construct('mysql:host=loca...', 'USUARIO', Object(SensitiveParameterValue), Array)
+#1 {main}
+  thrown in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php on line 3
+[16-Nov-2025 17:22:12 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'USUARIO'@'localhost' (using password: YES) in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php:3
+Stack trace:
+#0 /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php(3): PDO->__construct('mysql:host=loca...', 'USUARIO', Object(SensitiveParameterValue), Array)
+#1 {main}
+  thrown in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php on line 3
+[16-Nov-2025 17:22:12 America/Fortaleza] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000] [1045] Access denied for user 'USUARIO'@'localhost' (using password: YES) in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php:3
+Stack trace:
+#0 /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php(3): PDO->__construct('mysql:host=loca...', 'USUARIO', Object(SensitiveParameterValue), Array)
+#1 {main}
+  thrown in /home1/f36d2f13/pizzariasaopauloes.com/config/cardapio_data.php on line 3
